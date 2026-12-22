@@ -5,12 +5,10 @@ class Solution {
             return false;
         }
         for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
-            arr[ch-'a']++;
+            arr[s.charAt(i)-'a']++;
         }
         for(int i=0;i<t.length();i++){
-            char c=t.charAt(i);
-            arr[c-'a']--;
+            arr[t.charAt(i)-'a']--;
         }
         for(int i=0;i<arr.length;i++){
             if(arr[i]!=0){
